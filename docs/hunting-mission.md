@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # Hunting Missions — Hobota
@@ -88,6 +88,8 @@ Mission Points earned from Hunting Missions can be spent at the **Mission Shop**
     **Roulette Gold Coin** — `40` Mission Points
 
     [**Pet Accessory Box**](item-changes.md#pet-accessory-box) — `30` Mission Points
+
+    **Costume Little Abyss Dragon** (middle headgear) — `1,200` Mission Points
 
 !!! note "Weight and Space Check"
     The shop checks your weight and free inventory space before taking your **Mission Points**,

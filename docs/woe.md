@@ -1,6 +1,6 @@
 ---
 description: War of Emperium (WoE) is the guild event where guilds fight to conquer a castle, which unlocks a Guild Dungeon, nightly treasure chests and other bonuses.
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # WoE
@@ -59,6 +59,8 @@ On our server, WoE takes place every Saturday and lasts for one hour.
     If you possess an FE version of Saturday castles, upon breaking an SE castle you will automatically abandon your FE castles.
 
 ## Treasure Chest Drop
+
+Unopened treasure chests stay in a castle that has an owner when the next WoE starts. They are removed only when the Emperium breaks.
 
 | Castle Name. Town  | Treasure Chest 1 | Treasure Chest 2 |
 |--------------------|------------------|------------------|

@@ -1,7 +1,7 @@
 ---
 hide:
   - toc
-updated: 2026-10-13
+updated: 2026-12-01
 ---
 
 # ⚔️ PvP Arena
@@ -76,3 +76,12 @@ The arena's server-wide open, reminder, winner and close messages are shown by d
     Champion statues in Prontera display the top 3 with animated appearances.
 
 ![Dragon Helm Rewards](img/pvp_arena.webp){ .wiki-screenshot }
+
+## Combat Rankings
+
+Talk to the **Hall of Fame** NPC in Prontera (`/navi prontera 161/288`) and choose **Rankings**.
+
+- Choose **Last Match** or **All-Time Ranking**.
+- Rankings: Highest Damage Done, Highest Damage Received, Most Healing Done, Most Healing Received and Most Kills.
+- **Skill Breakdown** shows the skill damage of the top players, or your own.
+- Each ranking also shows your own place.

@@ -1,10 +1,14 @@
 ---
 hide:
   - toc
-updated: 2026-10-28
+updated: 2026-12-01
 ---
 
 # Halloween Event 2026
+
+!!! warning "Event Concluded"
+    The Halloween Event 2026 has ended. All Halloween activities and NPCs are gone for now, but the event may
+    return in the future. This page is kept for reference.
 
 ![Halloween Event 2026](img/Halloween/halloween-2026-cover@2x.webp){ .wiki-screenshot }
 

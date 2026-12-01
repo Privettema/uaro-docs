@@ -1,12 +1,12 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # Battlegrounds
 
 Battlegrounds (BG) are team-based PvP matches where two teams compete to complete objectives and earn **Valor Badges**.
 
-Join Battlegrounds from the **Battlegrounds NPC** in Prontera: `/navi prontera 163/171`.
+Join Battlegrounds from the **Maroll Battle Recruiter** in Prontera: `/navi prontera 163/171`.
 
 * Check the NPC to see the **currently active BG**, join a match, or browse the **BG Shop**.
 * You can also use `@bg` to join the BG queue from anywhere.
@@ -26,6 +26,15 @@ The Battlegrounds interface is part of the `Ctrl+G` window. It shows your team, 
 
 * Team chat goes through this window. The `#bg` channel is still available.
 * Inside a match, enemy guild members show only their name and the sword icon, not their own guild information.
+
+## Rankings
+
+Open the Battlegrounds rankings from the **Maroll Battle Recruiter**, from `@bg` or from the BG window.
+
+* Choose **All Battlegrounds** or one battleground, then **Last Match** or **All-Time Ranking**.
+* Rankings: Highest Damage Done, Highest Damage Received, Most Breaks, Most Healing Done, Most Healing Received and Most Kills.
+* **Skill Breakdown** shows the skill damage of the top players, or your own.
+* Each ranking also shows your own place.
 
 ## BG Happy Hour
 

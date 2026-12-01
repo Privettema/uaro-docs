@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-01
 ---
 
 # Custom NPCs
@@ -56,11 +56,11 @@ The [Main Office](main-office.md) in Prontera (`/navi prontera 134/184`) is the 
 | NPC | Location | Description |
 |:-----:|----------|-------------|
 | ![PVP NPC](img/NPC/pvp.gif)<br>**PVP Warper** | `/navi prontera 157/194` | Want a fight? The PVP Warper sends you straight into the shared arena and shows you how many challengers are waiting.<br>It also offers **Private Arenas**:<br>• Create a code-locked room on one of five maps (eight rooms per map, yours for 1 hour)<br>• Invite anyone with the 6 character code<br>• Same player cap and item restrictions as the public arenas |
-| ![Battlegrounds NPC](img/NPC/battlegrounds.gif)<br>**Battlegrounds** | `/navi prontera 165/170` | The **Battleground Info NPC** keeps you in the loop: see the active mode, count the fighters, stock up, and join the fray.<br>• Open the Battleground menu anywhere with `@bg` or [enter BG through commands](commands.md#battleground-commands)<br>• Announcements notify you when battles begin and can be turned off in [@settings → Announcement Config](commands.md#system-commands)<br>See the [Battlegrounds](battlegrounds.md) page for full details. |
+| ![Battlegrounds NPC](img/NPC/battlegrounds.gif)<br>**Battlegrounds** | `/navi prontera 165/170` | The **Maroll Battle Recruiter** keeps you in the loop: see the active mode, count the fighters, stock up, and join the fray.<br>• Open the Battleground menu anywhere with `@bg` or [enter BG through commands](commands.md#battleground-commands)<br>• Check the [Battlegrounds rankings](battlegrounds.md#rankings)<br>• Announcements notify you when battles begin and can be turned off in [@settings → Announcement Config](commands.md#system-commands)<br>See the [Battlegrounds](battlegrounds.md) page for full details. |
 | ![WoE Sign NPC](img/NPC/woe-info.gif)<br>**WoE Sign** | `/navi prontera 216/177` | The WoE Sign Board announces the next [War of Emperium](woe.md) and shows current castle ownership.<br>• For Pre-Trans details, check the [Pre-Trans WoE page](pre-trans-woe.md)<br>• Signs are also in [other cities](woe.md#woe-signs) |
 | ![Guild Battle Officer NPC](img/NPC/gvg-officer.gif)<br>**Guild Battle** | `/navi prontera 213/168` | The fight begins now! Enter the **Guild Battle Officer’s** PvP room where guilds settle their rivalries.<br>• Two guilds max<br>• Guild members only<br>• BG consumables permitted |
 | ![Training Dummy NPC](img/NPC/training-dummy.gif)<br>**Build Tester** | `/navi prontera 220/77` | **Target Dummies** allow you to test your build's effectiveness against different settings like size, race, element, and more. |
-| ![Sir Albrecht NPC](img/NPC/4_M_3RDPRIN1.gif)<br>**Sir Albrecht** | `/navi prontera 169/228` | **King of Emperium** (**KoE**) is a PvP/GvG event available only on uaRO.<br>• Guilds battle for control and protection of the Emperium in multiple themed battlefields<br>• Emphasizes tactical coordination and rewards players with valuable prizes for their participation<br>See the [King of Emperium](king-of-emperium.md) page for full details. |
+| ![Sir Albrecht NPC](img/NPC/4_M_3RDPRIN1.gif)<br>**Sir Albrecht** | `/navi prontera 169/228` | **King of Emperium** (**KoE**) is a PvP/GvG event available only on uaRO.<br>• Guilds battle for control and protection of the Emperium in multiple themed battlefields<br>• Emphasizes tactical coordination and rewards players with valuable prizes for their participation<br>• Check the [KoE rankings](king-of-emperium.md#koe-rankings)<br>See the [King of Emperium](king-of-emperium.md) page for full details. |
 
 !!! note "Bio Lab 4 Targets"
     The Build Tester's target dummies include the **Bio Lab 4** mini-bosses and MVPs -

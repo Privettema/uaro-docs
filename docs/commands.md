@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # Commands
@@ -153,7 +153,7 @@ The options in this menu are currently:
 8. **Show Teleport Pevious Position** - Shows your last teleport on the minimap
 9. **Direct Message Warning** -
 10. **Time Mode** - Toggle the night/day cycle between permanent night or day, or keep the default cycle
-11. **Item from Storage Weight Limit** - Determine how much weight you can carry from storage when moving items or using `@restock`
+11. **Item from Storage Weight Limit** - Determine how much weight you can carry from storage when moving items or using `@itemtake`
 12. **Anouncement Config** - Options for visibility of overhead announcements
 13. **Channel Config** - Options for visibility of active server chat channels
 14. **Headgears & Costumes (WoE)** - Toggle costume visibility on/off for WoE only
@@ -237,65 +237,40 @@ Autoloot groups select only specific items to be looted. If the main autoloot is
 5. Add or remove items from the loot list
 6. Close the UI, all changes **apply instantly** and **save automatically**
 
-## @restock / @qstore - Fast Storage
+## @quickstash - Fast Storage
 
-These commands can speed up your interaction with storage for consumable and miscellaneous items.
+`@quickstash` sets up two kinds of groups that move items between your inventory and storage in one command.
 
-- `@restock`
-  Pulls preconfigured items **from** storage up to preset quantities.
-- `@restockconfig`
-  Configures restock command for items and quantities to pull from storage.
-- `@qstore`
-  Puts preconfigured items **into** storage.
-- `@qstoreconfig`
-  Configures quick store command for items to put into storage.
+- **Item Groups** hold consumable and miscellaneous items, each with an amount.
+    - `@itemtake <number>` takes items from storage up to their amount.
+    - `@itemput <number>` stores everything above their amount. An amount of `0` stores them all.
+- **Gear Sets** save the equipment you are wearing: headgear, armor, weapon, shield, garment, shoes and accessories.
+    - `@geartake <number>` takes the set from storage.
+    - `@gearput <number>` unequips the set and stores it.
 
-### Limitations
-- Only works inside towns, including **Midgard Expedition Camp**, **Manuk** and **Splendide** in the New World
-- Must be used within a Kafra (Card or NPC), storage must be open
-- Only works with consumable and miscellaneous items, does not work with equips
-- **Restock**: Works under 90% weight (current or target %)
+The number is the group's place in its list, as `@quickstash` shows it. Type a command without a number to see your list.
 
-### ✨ Key Features
-- Improved management interface
-- Create up to 40 different lists of each type, with up to 40 items per list
-- Add/delete/rename lists easily
-- **Restock**: Pulls directly from storage to restock items
-- **Quick Store**: Takes items from inventory into storage
-- **Quick Store**: Define a number of an item to keep in inventory
+### Rules
 
-### 📦 Group Management
+- Storage must be open.
+- Works in towns, in Battlegrounds and in Eternal Bastion.
+- Doesn't work while trading, vending or dead.
+- Up to 40 groups per character, Item Groups and Gear Sets together, with up to 40 items per Item Group.
+- `@itemtake` stops at the weight limit you set under **Item from Storage Weight Limit** in [`@settings`](#settings-personal-configuration), or below 90% weight if you haven't set one.
 
-- Add or remove **individual items** per group
-- Clear a group by **deleting and recreating** the list
-- Each group operates independently
-- Only one of each group can be enabled at a time (one qstore, one restock)
+### How to Use
 
-### 📋 How to Use
+1. Type `@quickstash` and choose **Item Groups** or **Gear Sets**.
+2. For an Item Group, choose **Add Item Group**, then **Add Item** and enter the item ID and the amount to keep in your inventory. Find an item ID with `@itemid <item name>` or `@ii`.
+3. For a Gear Set, put on the equipment and choose **Save Current Equipment as New Set**.
+4. Open a group to rename it, delete it or change its items. A Gear Set can also be overwritten with what you are wearing now.
+5. Each Gear Set has two options:
+    - **Auto-equip on @geartake** puts the set on when you take it.
+    - **Store when another set is taken** stores this set when you take a different one.
+6. Changes save automatically.
 
-You will need the item ID for the lists. Find this info by using `@itemid <item name>` or `@ii`.
-
-#### Using `@restock`
-
-1. Type `@restockconfig` open the configuration UI
-2. Choose your group or **Add Restock Group**
-3. Manage the group by renaming or deleting
-4. Enable or disable the group
-5. Add or remove items from the list and set quantities
-6. Close the UI, all changes **apply instantly** and **save automatically**
-7. Type `@restock` while you are in a town with storage open to get your list items
-
-![Restock group menu](img/restock-config.png){ .wiki-screenshot }
-
-#### Using `@qstore`
-
-1. Type `@qstoreconfig` open the configuration UI
-2. Choose your group or **Add Quick Store Group**
-3. Manage the group by renaming or deleting
-4. Enable or disable the group
-5. Add or remove items from the list: set **0 for ALL** or set quantities to keep
-6. Close the UI, all changes **apply instantly** and **save automatically**
-7. Type `@qstore` while you are in a town with storage open to store list items
+!!! note "Old Commands"
+    `@restock` and `@qstore` still work for now, but they need the group number (`@restock 1`) and will be removed later. Your old restock and quick store groups were merged into `@quickstash`. If you haven't logged in since October 15, 2025, set your groups up again.
 
 ## @killcount — Enhanced Kill Tracking System
 
@@ -435,7 +410,7 @@ Get quick, accurate information about mobs and items in-game without having to s
     - **Request Tokens** — request WoE tokens
     - **Management** (guild leader only) — every permission setting per guild position
 
-    Members with bank access see the current guild bank balance when the menu opens.
+    Members with bank access see the current guild bank balance when the menu opens. The guild leader always has bank access.
 
     `@guildbank` and `@guildlog` have been removed — everything now lives in `@guild`.
 
@@ -504,7 +479,7 @@ Learn more about [Battlegrounds](battlegrounds.md).
 
 - `@bg`
 
-    Open the Battleground menu directly.
+    Open the Battleground menu directly, including the Battlegrounds [Rankings](battlegrounds.md#rankings).
 
 - `@bg queue` or `@bg join`
 
@@ -527,7 +502,7 @@ Learn more about [Battlegrounds](battlegrounds.md).
 Learn more about [King of Emperium (KoE)](king-of-emperium.md).
 
 - `@koerank`
-  Opens the KoE ranking menu.
+  Shows the longest Emperium holds of the current KoE match. All-time rankings are at **Sir Albrecht** (see [KoE Rankings](king-of-emperium.md#koe-rankings)).
 
 ### Duel Commands
 

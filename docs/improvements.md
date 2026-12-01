@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # Quality of Life Improvements
@@ -109,6 +109,7 @@ The party menu shows short letters in front of each member's name for the buffs 
 | **Item Use Delay** | A 50 millisecond delay applies between using items. |
 | **Visual AFK Status** | After 60 seconds idle (the same rule as autoloot), an AFK effect appears on your character, on top of any headgear or costume you wear. Any input removes it. It does not show in towns, while on Autotrade or with a shop open, or in WoE castles. |
 | **Personal Storage Space** | Personal storage holds 600 more items, for a total of 1,100. |
+| [](){ #inventory-expansion } **Inventory Expansion** | Each Inventory Expand Coupon adds 10 slots to your character's inventory, from the base 100 up to 200. Coupons come from the [Niflheim Dungeon](niflheim-dungeon.md#redemption-shop) shop and can't be traded. |
 | **Hide Cart** | Merchant classes can hide their own cart in `@settings`, under character settings. A hidden cart can't be opened with `Alt+W` until you unhide it, and skills that need a cart (Vending, Cart Boost) work as normal. Other players still see your cart. |
 
 
@@ -119,7 +120,7 @@ The party menu shows short letters in front of each member's name for the buffs 
 | **Guild Storage Logs** | Guild leader can check `@guild` to see who accessed storage, when they accessed it, and permit others to see the logs based on position. |
 | **Optimized WoE** | [Weekly FE and SE WoE](woe.md) gives flexibility in guild-based war. uaRO works closely with guild war leaders to optimize the WoE experience. |
 | **Pre-Trans WoE** | [Special weekly WoE mode](pre-trans-woe.md) just for Pre-Trans Classes and Extended Classes. |
-| **Guild Bank** | Guild Bank NPC for zeny storage and transfers. |
+| **Guild Bank** | Guild Bank NPC for zeny storage and transfers. The guild leader always has access. |
 
 
 ## Quest Improvements

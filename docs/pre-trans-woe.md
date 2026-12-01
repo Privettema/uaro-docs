@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-01
 ---
 
 # Pre-Trans WoE
@@ -52,6 +52,8 @@ Only guilds that meet these conditions and receive GM approval will be allowed t
     Castle rotations happen periodically as well as total active castle numbers based on WoE population and is subject to change.
 
 ## Treasure Chest Drop
+
+Unopened treasure chests stay in a castle that has an owner when the next WoE starts. They are removed only when the Emperium breaks.
 
 | Castle Name. Town  | Treasure Chest 1 | Treasure Chest 2 |
 |--------------------|------------------|------------------|

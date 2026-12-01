@@ -1,5 +1,5 @@
 ---
-updated: 2026-09-22
+updated: 2026-12-01
 ---
 
 # King of Emperium (KoE)
@@ -73,11 +73,13 @@ Rewards will be automatically mailed to winners after the event ends.
 
 ## KoE Rankings
 
-Use `@koerank` to view:
+During a KoE match, `@koerank` shows the longest Emperium holds of that match.
 
-- Longest Emperium Defenders
-- Top Guilds by Kills
-- Top Players by Kills
-- Top Emperium Breakers
+For all other rankings, choose **Rankings** at **Sir Albrecht**:
+
+- Choose **Last Match** or **All-Time Ranking**.
+- Rankings: Highest Damage Done, Highest Damage Received, Longest Time Held (guilds), Most Breaks, Most Healing Done, Most Healing Received and Most Kills.
+- **Skill Breakdown** shows the skill damage of the top players, or your own.
+- Each ranking also shows your own place.
 
 **Good luck and have fun!**
