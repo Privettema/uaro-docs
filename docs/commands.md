@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 # Commands
@@ -199,6 +199,7 @@ The `@lootconfig` command provides a **user-friendly UI** for managing autoloot 
 - **Toggle Autoloot** – Enable/disable autoloot and set a drop-rate threshold (decimals work, down to 0.01%)
 - **Ignore Items** – Exclude up to **100** unwanted items from autoloot
 - **Loot Groups** – Create and manage up to **40 custom loot groups**, with up to **100** items each
+- **Autoloot by Item Type** – Set a group to loot whole item types, such as Card or Pet Egg
 - **Group Functions** – Preset list system
 - **Rename Groups** – Fully customizable group names
 - **Quick Setup UI** – Easy and fast configuration via interface
@@ -234,21 +235,22 @@ Autoloot groups select only specific items to be looted. If the main autoloot is
 2. Choose your group or **Add Autoloot Group**
 3. Manage the group by renaming or deleting
 4. Enable or disable the group
-5. Add or remove items from the loot list
-6. Close the UI, all changes **apply instantly** and **save automatically**
+5. Choose **Autoloot by Item Type** to turn item types on or off for the group: Healing, Usable, Etc, Weapon, Armor, Card, Pet Egg, Pet Armor and Ammo. They are looted while the group is enabled
+6. Add or remove items from the loot list
+7. Close the UI, all changes **apply instantly** and **save automatically**
 
 ## @quickstash - Fast Storage
 
 `@quickstash` sets up two kinds of groups that move items between your inventory and storage in one command.
 
-- **Item Groups** hold consumable and miscellaneous items, each with an amount.
+- **Item Groups** hold consumables, miscellaneous items and equipment, each with an amount.
     - `@itemtake <number>` takes items from storage up to their amount.
-    - `@itemput <number>` stores everything above their amount. An amount of `0` stores them all.
+    - `@itemput <number>` stores everything above their amount. An amount of `0` stores them all. For equipment, that is every unequipped copy, including refined and carded ones.
 - **Gear Sets** save the equipment you are wearing: headgear, armor, weapon, shield, garment, shoes and accessories.
     - `@geartake <number>` takes the set from storage.
     - `@gearput <number>` unequips the set and stores it.
 
-The number is the group's place in its list, as `@quickstash` shows it. Type a command without a number to see your list.
+The number is the group's place in its list, as `@quickstash` shows it. Without a number, a command uses your default group. If you have not set one, it shows your list.
 
 ### Rules
 
@@ -264,13 +266,14 @@ The number is the group's place in its list, as `@quickstash` shows it. Type a c
 2. For an Item Group, choose **Add Item Group**, then **Add Item** and enter the item ID and the amount to keep in your inventory. Find an item ID with `@itemid <item name>` or `@ii`.
 3. For a Gear Set, put on the equipment and choose **Save Current Equipment as New Set**.
 4. Open a group to rename it, delete it or change its items. A Gear Set can also be overwritten with what you are wearing now.
-5. Each Gear Set has two options:
+5. Choose **Default** in a group to make it your default. You can have one default Item Group and one default Gear Set.
+6. Each Gear Set has two options:
     - **Auto-equip on @geartake** puts the set on when you take it.
     - **Store when another set is taken** stores this set when you take a different one.
-6. Changes save automatically.
+7. Changes save automatically.
 
 !!! note "Old Commands"
-    `@restock` and `@qstore` still work for now, but they need the group number (`@restock 1`) and will be removed later. Your old restock and quick store groups were merged into `@quickstash`. If you haven't logged in since October 15, 2025, set your groups up again.
+    `@restock` and `@qstore` still work for now, with a group number (`@restock 1`) or your default group, and will be removed later. Your old restock and quick store groups were merged into `@quickstash`. If you haven't logged in since October 15, 2025, set your groups up again.
 
 ## @killcount — Enhanced Kill Tracking System
 

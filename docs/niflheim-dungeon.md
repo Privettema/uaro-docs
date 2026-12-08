@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 # Niflheim Dungeon
@@ -54,6 +54,10 @@ Trade them at the [Redemption Shop](#redemption-shop).
 | ![Inventory Expand Coupon](img/item25791.gif) [Inventory Expand Coupon](improvements.md#inventory-expansion) | ![Zelunium](img/item25731.gif) 40 Zelunium | `25791`{ .copy } |
 | ![Topalit Egg](img/item9077.gif) Topalit Egg | ![Zelunium](img/item25731.gif) 75 Zelunium | `9077`{ .copy } |
 | ![Amelit Egg](img/item9078.gif) Amelit Egg | ![Zelunium](img/item25731.gif) 75 Zelunium | `9078`{ .copy } |
+| ![Rubylit Egg](img/item9074.gif) Rubylit Egg | ![Zelunium](img/item25731.gif) 75 Zelunium | `9074`{ .copy } |
+| ![Sapphilit Egg](img/item9075.gif) Sapphilit Egg | ![Zelunium](img/item25731.gif) 75 Zelunium | `9075`{ .copy } |
+| ![Emelit Egg](img/item9076.gif) Emelit Egg | ![Zelunium](img/item25731.gif) 75 Zelunium | `9076`{ .copy } |
+| ![Mythlit Egg](img/item9079.gif) Mythlit Egg | ![Zelunium](img/item25731.gif) 75 Zelunium | `9079`{ .copy } |
 | ![Sweet Candy](img/item5412.gif) Sweet Candy | ![Shadowdecon](img/item25729.gif) 100 Shadowdecon | `5412`{ .copy } |
 | ![Manteau of Fighter](img/item480670.gif) [Manteau of Fighter](item-changes.md#manteau-of-fighter) | ![Shadowdecon](img/item25729.gif) 100 Shadowdecon | `480670`{ .copy } |
 | ![Manteau of Defender](img/item480672.gif) [Manteau of Defender](item-changes.md#manteau-of-defender) | ![Shadowdecon](img/item25729.gif) 100 Shadowdecon | `480672`{ .copy } |

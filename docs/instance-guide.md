@@ -1,5 +1,5 @@
 ---
-updated: 2026-10-14
+updated: 2026-12-08
 ---
 
 # Instance Guide
@@ -54,6 +54,17 @@ Instances require **full clears** to unlock subsequent run count up to the limit
 
 ### Run Statistics
 When the final boss dies, a copy of every party member appears at the exit showing their **Damage Dealt**, **Damage Taken**, **Heal Done**, **Heal Taken**, **Deaths** and **Mob Kills** for the whole run. The stats stay up for a few minutes before the instance closes.
+
+### Timer Ranking
+
+Each instance keeps a ranking of its 3 fastest party times, listed with names. View it from the **Ranking** option at the instance's entrance NPC.
+
+- A name can only appear once.
+- The timer starts when all party members type `!ready` in Endless Tower, Endless Cellar, Eternal Bastion and Wolfchev's Laboratory. In Horror Toy Factory, Sealed Shrine and Nidhoggur's Nest, it starts when the party leader starts the run.
+- The timer ends when the last boss is killed.
+
+!!! note "In Testing"
+    The ranking is being tested and gives no rewards.
 
 ## Blocked Items and Skills
 

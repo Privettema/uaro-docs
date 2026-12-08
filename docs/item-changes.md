@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-01
+updated: 2026-12-08
 ---
 
 # Item Changes
@@ -108,7 +108,7 @@ Items that uaRO added, removed or changed. Each row describes the item as it wor
 | [](){ #red-lantern } ![Red Lantern](img/item2976.gif) Red Lantern [1] | `2976`{ .copy } | Required Level 20<br> Equippable by All except Novice, Taekwon, Star Gladiator |
 | ![Robo Eye](img/item5325.gif) Robo Eye | `5325`{ .copy } | Dropped by Vesper `1685`{ .copy }<br>Drop rate: [Monster Changes](monster-changes.md) |
 | ![Satanic Bone Helm](img/item5529.gif) Satanic Bone Helm [1] | `5529`{ .copy } | Required Level 1 |
-| [](){ #shell-of-resistance } ![Shell of Resistance](img/item2132.gif) Shell of Resistance [1] | `2132`{ .copy } | Defense 4<br>Increases resistance to all elemental properties except Neutral by 15%<br>At +7, immune to Stone Curse and Critical Wounds<br>Required Level 90<br>Equippable by all Transcendent jobs<br><br>Acquisition: [Niflheim Dungeon](niflheim-dungeon.md#redemption-shop): Casper, 150 Shadowdecon |
+| [](){ #shell-of-resistance } ![Shell of Resistance](img/item2132.gif) Shell of Resistance [1] | `2132`{ .copy } | Defense 4<br>Increases resistance to all elemental properties except Neutral by 15%<br>At +7, increases resistance to Stone Curse and Critical Wounds by 40%<br>At +9, a further 50% resistance to Stone Curse and Critical Wounds (90% in total)<br>Required Level 90<br>Equippable by all Transcendent jobs<br><br>Acquisition: [Niflheim Dungeon](niflheim-dungeon.md#redemption-shop): Casper, 150 Shadowdecon |
 | ![Shinobi Sash](img/item2654.gif) Shinobi Sash | `2654`{ .copy }, `52290`{ .copy } | Slots can be added by Leablem: 5% success rate for 1,000,000z and 1 Elunium |
 | ![Sigrun's Wings](img/item5592.gif) Sigrun's Wings | `5592`{ .copy } | Dropped by Gryphon `1259`{ .copy }<br>Drop rate: [Monster Changes](monster-changes.md) |
 | ![Snake Head](img/item5388.gif) Snake Head | `5388`{ .copy } | Dropped by Evil Snake Lord `1418`{ .copy }<br>Drop rate: [Monster Changes](monster-changes.md)<br>No slots |
