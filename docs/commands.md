@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-08
+updated: 2026-12-15
 ---
 
 # Commands
@@ -156,8 +156,9 @@ The options in this menu are currently:
 11. **Item from Storage Weight Limit** - Determine how much weight you can carry from storage when moving items or using `@itemtake`
 12. **Anouncement Config** - Options for visibility of overhead announcements
 13. **Channel Config** - Options for visibility of active server chat channels
-14. **Headgears & Costumes (WoE)** - Toggle costume visibility on/off for WoE only
-15. **Character Settings** - Per-character options, such as **Hide Cart** for merchant classes and **Arrow Crafting Amount** (1-300 crafts per use) for characters that have learned Arrow Crafting
+14. **Storage Names** - Rename your 5 storage tabs (up to 23 characters each), or restore their default names
+15. **Headgears & Costumes (WoE)** - Toggle costume visibility on/off for WoE only
+16. **Character Settings** - Per-character options, such as **Hide Cart** for merchant classes and **Arrow Crafting Amount** (1-300 crafts per use) for characters that have learned Arrow Crafting
 
 ### Hide Pets
 Finding pets distracting? Access these options through the menu, or via commands.
@@ -254,7 +255,7 @@ The number is the group's place in its list, as `@quickstash` shows it. Without 
 
 ### Rules
 
-- Storage must be open.
+- Storage must be open. Items move to and from the storage tab you opened.
 - Works in towns, in Battlegrounds and in Eternal Bastion.
 - Doesn't work while trading, vending or dead.
 - Up to 40 groups per character, Item Groups and Gear Sets together, with up to 40 items per Item Group.

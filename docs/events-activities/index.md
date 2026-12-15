@@ -52,9 +52,13 @@ Seasonal events run for a limited time and may return in the future.
 
 <div class="grid cards" markdown>
 
+- [**❄️ Christmas Event 2026**](../christmas-event-2026.md)
+
+    Live now! A 12-day story in Lutie, the Winter Festival in Aldebaran and a Snowball Fight battleground.
+
 - [**🦇 Halloween Event 2026**](../halloween-event-2026.md)
 
-    Live now! Trick or Treat, a 7-day story and a weekly party instance.
+    Ended. May return in the future.
 
 - [**🏖️ Summer Festival 2026**](../summer-event-2026.md)
 

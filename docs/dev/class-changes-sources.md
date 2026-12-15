@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-15
 ---
 
 # Class Changes Source Comparison
@@ -125,6 +125,7 @@ How to read it:
 | Raging Palm Strike | SP 2/4/6/8/10 | SP 1/2/4/6/8 | Same | Not checked | emulator only |
 | Raging Quadruple Blow | SP 11-15 | SP 2/4/6/8/10 | Same | Not checked | emulator only |
 | Raging Thrust | SP 11-15 | SP 2/4/6/8/10 | Same | Not checked | emulator only |
+| Amplify Magic Power | Next damaging spell within 30 seconds, +5% MATK per level, SP 14-50 | Toggle, +5% MATK per level, 0 SP to toggle; damage skills cost the level's SP extra; AoE spells get 30% of the bonus on PvP, GvG, WoE, KoE and BG maps | Same as Original | Not checked | emulator only (patch 12152026) |
 
 ## Thief, Assassin and Rogue
 
@@ -136,7 +137,9 @@ How to read it:
 | Venom Dust | 1 Red Gemstone | No gemstone | Same | Same | match |
 | Backstab | Behind only, cannot miss, ASPD-based delay | Any direction; 0.333 second cooldown | 0.5 second after-cast delay | ASPD-based | partial. Caveat: iRO ranked above emulators for the Original |
 | Chase Walk | 10 second delay, 30 second bonus | 5 second delay | Same | 30 seconds; delay not stated | partial (patch 09032026) |
+| Full Strip | 5 levels: 7-15% base success, 75-135 seconds, SP 22-30 | 1 level with the level 5 values | Same as Original | Not checked | emulator only (patch 12152026) |
 | Graffiti | Needs Flag Graffiti Level 5, which needs Cleaner Level 1 | No requirement; Cleaner and Flag Graffiti removed, points refunded | Same | Not checked | emulator only (patch 11242026) |
+| Reject Sword | Needs Strip Weapon Level 1 | No requirement | Same as Original | Not checked | emulator only (patch 12152026) |
 | Plagiarism | Copy from another player | Tutor NPC for 25,000z; overwrite with higher level | No data | Not checked | unverified |
 | Preserve | 10 minutes; not saved on logout | Infinite toggle; saved on logout | Same | 10 minutes, dispellable | partial |
 
@@ -212,11 +215,8 @@ How to read it:
 | Row | Why it is not on the page |
 |-|-|
 | Brandish Spear | Official knockback is 2 cells (iRO Wiki, rAthena), the same as uaRO. Only Hercules says 3. |
-| Amplify Magic Power | Official already boosts every tick of the amplified spell (both emulators, iRO Wiki). |
 | Rest | Official Vaporize also stores the homunculus; the uaRO difference belongs to Bioethics. |
-| Reject Sword | Its only change was the reflect cap, which is covered by Reflected Damage. |
 | Gospel | The status already resets on relog (Hercules). |
-| Full Strip | Removed on death officially too (Hercules). |
 | Song buff duration and icons | Official songs already linger after leaving the area and show icons (rAthena, maintainer). |
 | Resurrect Homunculus | Not a change. |
 | Soul Link Equips | A bug fix; the page said "same as the original". |

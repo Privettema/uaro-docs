@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-24
+updated: 2026-12-15
 ---
 
 # Class Changes
@@ -103,6 +103,7 @@ Status effects that behave differently from the official game.
 
 | Skill | Original | uaRO Changes |
 |-|-|-|
+| ![Amplify Magic Power](img/Class_Changes/hw_magicpower.gif) Amplify Magic Power | Increases MATK by 5% per level for the next damaging spell cast within 30 seconds.<br>Costs 14-50 SP. | On/off toggle with no duration. Increases MATK by 5% per level while active.<br>Toggling costs 0 SP and keeps the original cast time.<br>While active, every damage skill also costs the SP of the active Amplify Magic Power level (14-50).<br>On PvP, GvG, WoE, KoE and Battleground maps, AoE spells get only 30% of the MATK increase. |
 | ![Ice Wall](img/Class_Changes/wz_icewall.gif) Ice Wall | Can be used on MVP maps. | Cannot be used on MVP maps. |
 | ![Magic Crasher](img/Class_Changes/hw_magiccrasher.png) Magic Crasher | Physical attack that deals damage based on MATK instead of ATK, reduced by the target's DEF. Uses the weapon's element. | Pierces 75% of the DEF of non-player monsters and damage is doubled. Cards still apply, as does the active element on the weapon (converters/scrolls). |
 | ![Sightrasher](img/Class_Changes/wz_sightrasher.gif) Sightrasher | Damages targets through obstacles and walls. | Cannot go through obstacles or walls (exception: Biolabs 3/4). |
@@ -263,9 +264,11 @@ Venom Knife can be found at our [Inn Tool Dealers](dealers.md#enhanced-tool-deal
 |-|-|-|
 | ![Backstab](img/Class_Changes/rg_backstab.gif) Backstab | Can only be used from behind the enemy. Cannot miss, and turns the target to face the caster, which prevents repeated use.<br>The delay depends on ASPD. | Can be performed like most attack skills.<br>Fixed cooldown of 0.333 seconds. |
 | ![Chase Walk](img/Class_Changes/st_chasewalk.gif) Chase Walk | After a delay of 10 seconds, it increases STR for 30 seconds. | Delay reduced to 5 seconds. |
+| ![Full Strip](img/Class_Changes/st_fullstrip.png) Full Strip | 5 levels: 7%-15% base success rate, 75-135 seconds, 22-30 SP. | 1 level with the old level 5 values: 15% base success rate, 135 seconds, 30 SP. |
 | ![Graffiti](img/Class_Changes/rg_graffiti.png) Graffiti | Requires Flag Graffiti Level 5, which requires Cleaner Level 1. | No skill requirements.<br>Cleaner and Flag Graffiti are removed from the skill tree, and skill points spent on them are refunded. |
 | ![Plagiarism](img/Class_Changes/rg_plagiarism.gif) Plagiarism | Skills must be copied from another player. | The [Plagiarism Tutor](custom-npc.md#skills) lets Rogues and Stalkers copy skills for 25,000z, and refuses the trade while Preserve is active.<br>A skill you already know can be overwritten when a higher Level is offered, including with normal in-combat Plagiarism. |
 | ![Preserve](img/Class_Changes/st_preserve.gif) Preserve | Duration of 10 minutes.<br>Does not persist through logout. | Infinite duration. Becomes an on/off toggle.<br>Persists through logout. |
+| ![Reject Sword](img/Class_Changes/st_rejectsword.gif) Reject Sword | Requires Strip Weapon Level 1. | No skill requirements. |
 
 </div>
 
