@@ -1,7 +1,7 @@
 ---
 hide:
   - toc
-updated: 2026-11-24
+updated: 2026-12-22
 ---
 
 # 🤖 Auto Events
@@ -11,7 +11,7 @@ updated: 2026-11-24
 These events require no manual hosting and are available to all players.
 
 Use the **`@event`** command to join open registrations, see which event is currently
-running, and check the schedule of all 4 automated events.
+running, and check the schedule of all 4 automated events. It works from towns and town interiors.
 
 ## 🎭 Disguise Event
 

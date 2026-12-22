@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-15
+updated: 2026-12-22
 ---
 
 # Commands
@@ -107,7 +107,7 @@ Every in-game command on uaRO, grouped by what it does. Type `@commands` in game
 
 - `@event`
 
-    Join open registrations, see which event is currently running, and check the schedule of all `4` [automated events](auto-events.md). Replaces `@bombring` and `@dice`.
+    Join open registrations, see which event is currently running, and check the schedule of all `4` [automated events](auto-events.md). Works from towns and town interiors. Replaces `@bombring` and `@dice`.
 
 - `@memo {<1-4>}`
 
@@ -156,7 +156,7 @@ The options in this menu are currently:
 11. **Item from Storage Weight Limit** - Determine how much weight you can carry from storage when moving items or using `@itemtake`
 12. **Anouncement Config** - Options for visibility of overhead announcements
 13. **Channel Config** - Options for visibility of active server chat channels
-14. **Storage Names** - Rename your 5 storage tabs (up to 23 characters each), or restore their default names
+14. **Storage Config** - Rename your 3 storage tabs (up to 23 characters each) or restore their default names, choose the **Bulk Buy Storage**, turn **Open Previous Storage** on or off, and set a storage for **Usables**, **Equips** and **Misc** items, used by [`@cs`](#storage-commands)
 15. **Headgears & Costumes (WoE)** - Toggle costume visibility on/off for WoE only
 16. **Character Settings** - Per-character options, such as **Hide Cart** for merchant classes and **Arrow Crafting Amount** (1-300 crafts per use) for characters that have learned Arrow Crafting
 
@@ -240,6 +240,18 @@ Autoloot groups select only specific items to be looted. If the main autoloot is
 6. Add or remove items from the loot list
 7. Close the UI, all changes **apply instantly** and **save automatically**
 
+## Storage Commands
+
+Personal storage has 3 tabs: Storage A, B and C. Storage NPCs open Storage A, or your last used tab if you turn on **Open Previous Storage** in [`@settings`](#settings-personal-configuration) > **Storage Config**.
+
+- `@switchstorage` or `@ss`
+
+    Switches to another of your storage tabs while your storage is open. The menu shows how many item slots each tab uses.
+
+- `@compactstorage` or `@cs`
+
+    Stacks your items across all 3 tabs. Every copy of an item goes to the first storage that already holds it (Storage A before B before C), and if that storage is full, the rest goes to the next one. Items of a category you set in **Storage Config** (Usables, Equips or Misc) go to that storage instead. Each tab is also sorted, and you get a recap of how many items moved and stacks merged. Your storage must be open, and you can use it once every 5 seconds.
+
 ## @quickstash - Fast Storage
 
 `@quickstash` sets up two kinds of groups that move items between your inventory and storage in one command.
@@ -255,7 +267,7 @@ The number is the group's place in its list, as `@quickstash` shows it. Without 
 
 ### Rules
 
-- Storage must be open. Items move to and from the storage tab you opened.
+- Storage must be open. Items move to and from the storage tab that is open. Switch tabs with [`@ss`](#storage-commands).
 - Works in towns, in Battlegrounds and in Eternal Bastion.
 - Doesn't work while trading, vending or dead.
 - Up to 40 groups per character, Item Groups and Gear Sets together, with up to 40 items per Item Group.

@@ -1,7 +1,7 @@
 ---
 hide:
   - toc
-updated: 2026-12-15
+updated: 2026-12-22
 ---
 
 # Christmas Event 2026
@@ -122,12 +122,12 @@ The snowmen also trade Ice Cookies for buff cookies. Each restores 5% HP and las
 
 | Cookie | NPC | Price | Effect | ID |
 |--------|-----|-------|--------|----|
-| Frosty Winter Cookie | Winter `/navi aldebaran 183/159` | 10 Ice Cookie | +5% ATK | `23550` |
-| Frosty Snow Cookie | Snow `/navi aldebaran 179/170` | 10 Ice Cookie | +15 HIT | `23549` |
+| Frosty Winter Cookie | Winter `/navi aldebaran 183/159` | 10 Ice Cookie | +5% ATK | `52572` |
+| Frosty Snow Cookie | Snow `/navi aldebaran 179/170` | 10 Ice Cookie | +15 HIT | `52571` |
 | Festi Cookie | Festi `/navi aldebaran 182/168` | 10 Ice Cookie | 5% less attack delay | `23551` |
 | Flora Cookie | Flora `/navi aldebaran 183/164` | 10 Ice Cookie | +5% MATK | `23552` |
 
-The [Snow Merchant](#snow-merchant) sells all four for the same price. You can't eat them in PvP, WoE, King of Emperium, battlegrounds or guild dungeons, and a buff you already have ends when you enter one of these.
+You can't eat them in PvP, WoE, King of Emperium, battlegrounds or guild dungeons, and a buff you already have ends when you enter one of these.
 
 ### Event Monster Drops
 
@@ -225,7 +225,6 @@ Talk to the **Snow Merchant** in Lutie `/navi xmas 142/123`. The top prize is **
     | Winter Mint Tea | SP cost of skills -10% for 30 minutes | 10 | `52562` |
     | Spiced Gingerbread | +5% physical damage to Demon monsters for 10 minutes | 10 | `52563` |
     | Christmas Cake | Magnificat Level 3 for you and nearby party members for 1 minute | 10 | `52565` |
-    | Frosty Snow, Frosty Winter, Festi or Flora Cookie | See [Winter Festival](#winter-festival) | 10 | `23549`, `23550`, `23551`, `23552` |
     | Snow Globe Shield | Absorbs damage up to 10% of Max HP for 30 seconds. 1 minute cooldown | 5 | `52564` |
     | Lucky Cookie | Gloria Level 5, Magnificat Level 1 or Impositio Manus Level 3 at random | 5 | `52568` |
     | Transformation Candy | Turns you into a Santa Poring, Christmas Cookie or Naughty Goblin for 10 minutes. Movement speed +5%. Not in castles, in instances or while disguised | 5 | `52569` |

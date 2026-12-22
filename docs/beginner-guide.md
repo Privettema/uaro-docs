@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 # uaRO Beginner's Info & Quick Start Guide
@@ -100,7 +100,7 @@ This change values the party size: filling a party with classes that don't contr
 One special use case are parties like Sleeper Parties, where everyone levels on their own (and items are not shared) but they share Exp - even If the kill count differs, everyone levels faster than on their own.
 
 #### Idle Mechanic
-Exp and Item sharing is disabled for idle members after 60 seconds. You are idle when you don't make an input, like moving or skill usage. In order to be counted as active, you need to use a skill other than First Aid and move at least one cell.
+Exp and Item sharing is disabled for idle members after 60 seconds. You are idle when you don't make an input, like moving or skill usage. In order to be counted as active, you need to use a skill other than First Aid and move at least one cell. Attacking without landing a hit for 10 seconds doesn't count as activity.
 
 ### [Repeatable EXP Quests](repeatable-quests.md)
 These are important for three reasons:

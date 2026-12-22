@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-08
+updated: 2026-12-22
 ---
 
 # Instance Guide
@@ -57,7 +57,7 @@ When the final boss dies, a copy of every party member appears at the exit showi
 
 ### Timer Ranking
 
-Each instance keeps a ranking of its 3 fastest party times, listed with names. View it from the **Ranking** option at the instance's entrance NPC.
+Each instance keeps a ranking of its 3 fastest party times, listed with names, the party name and the date of the clear. View it from the **Ranking** option at the instance's entrance NPC.
 
 - A name can only appear once.
 - The timer starts when all party members type `!ready` in Endless Tower, Endless Cellar, Eternal Bastion and Wolfchev's Laboratory. In Horror Toy Factory, Sealed Shrine and Nidhoggur's Nest, it starts when the party leader starts the run.

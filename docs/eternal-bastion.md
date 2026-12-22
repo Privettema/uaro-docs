@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-22
+updated: 2026-12-22
 ---
 
 # Eternal Bastion
@@ -95,7 +95,7 @@ The **Master Craftsman** can also remove them again. All enchants are switched o
 | Mechanic | Description |
 |----------|-------------|
 | **Wave Timer** | 120 seconds per wave, 300 seconds for Wave 100. |
-| **Skip Vote** | `!skip` command (majority vote >50%) to advance, which stacks current and next wave mobs for faster clearing. Disabled at milestone waves. |
+| **Skip Vote** | `!skip` command (majority vote >50%) to advance, which stacks current and next wave mobs for faster clearing. Disabled at milestone waves. `!skip` has a 1 second cooldown, so a double `!skip` can't skip two waves. |
 | **Status Effects** | From wave 61, a 50% chance every 60 seconds of Curse, Silence, Confusion, Blind or Bleeding (10 seconds, unavoidable). |
 | **Meteor Storm** | From wave 81, a 25% chance every 60 seconds of volcanic strikes around each player: 3-5 bursts with 2-second intervals. |
 

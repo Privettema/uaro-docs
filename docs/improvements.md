@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-15
+updated: 2026-12-22
 ---
 
 # Quality of Life Improvements
@@ -107,8 +107,8 @@ The party menu shows short letters in front of each member's name for the buffs 
 | **Item Protection** | Costumes, pet eggs, cards, carded equipment, items refined to +4 or higher and some headgear can no longer be sold to NPCs or dropped. |
 | **Food Buff Stacking** | Foods of the same stat stack: the higher one is in effect and the lower one resumes when it ends. A higher tier food ends the lower one and starts at full duration. |
 | **Item Use Delay** | A 50 millisecond delay applies between using items. |
-| **Visual AFK Status** | After 60 seconds idle (the same rule as autoloot), an AFK effect appears on your character, on top of any headgear or costume you wear. Any input removes it. It does not show in towns, while on Autotrade or with a shop open, or in WoE castles. |
-| [](){ #personal-storage } **Personal Storage Space** | Personal storage has 5 tabs, Storage A to Storage E, of 600 items each: 3,000 items in total, shared by all characters on your account. Every storage NPC asks which tab to open, with the last used tab listed first. Rename tabs with **Storage Names** in [`@settings`](commands.md#settings-personal-configuration). |
+| **Visual AFK Status** | After 60 seconds idle (the same rule as autoloot), an AFK effect appears on your character, on top of any headgear or costume you wear. Any input removes it, but attacking without landing a hit for 10 seconds doesn't count as activity. It does not show in towns, while on Autotrade or with a shop open, or in WoE castles. |
+| [](){ #personal-storage } **Personal Storage Space** | Personal storage has 3 tabs, Storage A to Storage C, of 1,200 items each: 3,600 items in total, shared by all characters on your account. Storage NPCs open Storage A, or your last used tab if you turn on **Open Previous Storage**. Switch tabs with [`@ss`](commands.md#storage-commands) and stack copies of an item across tabs with [`@cs`](commands.md#storage-commands). Rename tabs, choose the Bulk Buy storage and set storages for Usables, Equips and Misc items in **Storage Config** in [`@settings`](commands.md#settings-personal-configuration). |
 | [](){ #inventory-expansion } **Inventory Expansion** | Each Inventory Expand Coupon adds 10 slots to your character's inventory, from the base 100 up to 200. Coupons come from the [Niflheim Dungeon](niflheim-dungeon.md#redemption-shop) shop and can't be traded. |
 | **Hide Cart** | Merchant classes can hide their own cart in `@settings`, under character settings. A hidden cart can't be opened with `Alt+W` until you unhide it, and skills that need a cart (Vending, Cart Boost) work as normal. Other players still see your cart. |
 
@@ -139,7 +139,7 @@ In addition to the **Quest x2 EXP Bonus**, some game quests are improved or give
 To improve large-quantity purchases, the following system has been implemented:
 
 - When purchasing **30,000 units of a single item**, a confirmation dialog will appear
-- Upon confirmation, the purchased stack will be **automatically sent to Storage A**, your first storage tab
+- Upon confirmation, the purchased stack will be **automatically sent to your Bulk Buy storage**: Storage A, unless you choose another tab in `@settings` > **Storage Config**
 - A maximum of **10 stacks (30,000 each)** of the same item can exist in storage at any given time
 
 ![Fast Regen](img/bulk_img.webp)
