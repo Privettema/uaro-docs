@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # uaRO Beginner's Info & Quick Start Guide
@@ -93,6 +93,8 @@ If you sit, after 10 seconds you have a super regeneration that fills your HP / 
 
 
 ### Party Features
+
+To find a party or recruit members, open the [Adventurer Agency](improvements.md#adventurer-agency) with `Ctrl+Z`.
 
 #### Party EXP Bonus
 For every member in the party, all get a +15% Exp Bonus. So at a full party, all get 280% Exp instead of 100%.
@@ -577,10 +579,10 @@ How to do it:
 1. Use the Emperium (`714`) to create a guild
 2. Invite the characters of your choice
 3. Tax 2M for first Guild Level
-4. Level up “Guild Storage Expansion”
-5. Assign a rank with the “Strg Permit” to all characters, who shall access the guild storage
+4. Level up “Guild Storage Expansion”: 800 slots at Level 1, up to 2 tabs and 2,400 slots at Level 5 ([all sizes](improvements.md#guild-storage-size))
+5. Assign a rank with the “Strg Permit” to all characters, who shall access the guild storage. The guild leader can limit deposit and withdrawal for each tab in `@guild` > **Management**
 
-Now you can easily share items between characters of different accounts. There is a guild bank NPC to share zeny found in the market and in Prontera.
+Now you can easily share items between characters of different accounts. There is a guild bank NPC to share zeny found in the market and in Prontera. The guild leader grants members deposit and withdrawal access in `@guild`.
 
 ### Replay and Screenshot for Reports and Troubleshooting
 

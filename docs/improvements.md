@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # Quality of Life Improvements
@@ -87,6 +87,15 @@ The party menu shows short letters in front of each member's name for the buffs 
 | `U` | Assumptio |
 | `+` | Devotion |
 
+## Adventurer Agency
+
+The Adventurer Agency lists parties that are looking for members. Open it with `Ctrl+Z` (default shortcut).
+
+- **Posting a listing**: Party leaders set a purpose, a level range, the roles they need (Tanker, Healer, Dealer, Assist) and a note of up to 24 characters. The listing shows the party's member count.
+- **Finding a party**: Search by level range, purpose, role or a keyword in the note. The newest listings are on top.
+- **Joining**: Send a join request to the leader straight from the listing. You must be within its level range and not in a party.
+- **Waiting for an answer**: A request lasts 5 minutes. If the leader hasn't answered, you can send another after 60 seconds.
+- **Hidden listings**: A listing is hidden while the leader is offline and removed when the party disbands.
 
 ## Optimized Mechanics
 
@@ -116,11 +125,22 @@ The party menu shows short letters in front of each member's name for the buffs 
 ### Guild Refinements
 | Feature | Description |
 |---|---|
-| **Guild Storage Access** | Guild storage can be accessed from most Kafras. |
-| **Guild Storage Logs** | Guild leader can check `@guild` to see who accessed storage, when they accessed it, and permit others to see the logs based on position. |
+| **Guild Storage Access** | Guild storage can be accessed from most Kafras. Each tab can be used by one member at a time. The guild leader sets deposit and withdrawal access per position for each tab, and renames tabs, in [`@guild`](commands.md#guild-commands) > **Management**. By default, positions with storage permission can deposit and withdraw in both tabs. |
+| **Guild Storage Space** | Up to 2 tabs of 1,200 items each, 2,400 in total. The size depends on the Guild Storage Expansion skill, see [Guild Storage Size](#guild-storage-size). |
+| **Guild Storage Logs** | Guild leader can check `@guild` to see who accessed storage, when they accessed it and which tab they used, and permit others to see the logs based on position. |
 | **Optimized WoE** | [Weekly FE and SE WoE](woe.md) gives flexibility in guild-based war. uaRO works closely with guild war leaders to optimize the WoE experience. |
 | **Pre-Trans WoE** | [Special weekly WoE mode](pre-trans-woe.md) just for Pre-Trans Classes and Extended Classes. |
-| **Guild Bank** | Guild Bank NPC for zeny storage and transfers. The guild leader always has access. |
+| **Guild Bank** | Guild Bank NPC for zeny storage and transfers. The guild leader always has access and grants deposit and withdrawal access per position. |
+
+#### Guild Storage Size
+
+| Guild Storage Expansion | Tab 1 | Tab 2 | Total |
+|---|---|---|---|
+| Level 1 | 800 | - | 800 |
+| Level 2 | 1,200 | - | 1,200 |
+| Level 3 | 1,200 | 400 | 1,600 |
+| Level 4 | 1,200 | 800 | 2,000 |
+| Level 5 | 1,200 | 1,200 | 2,400 |
 
 
 ## Quest Improvements
@@ -139,7 +159,7 @@ In addition to the **Quest x2 EXP Bonus**, some game quests are improved or give
 To improve large-quantity purchases, the following system has been implemented:
 
 - When purchasing **30,000 units of a single item**, a confirmation dialog will appear
-- Upon confirmation, the purchased stack will be **automatically sent to your Bulk Buy storage**: Storage A, unless you choose another tab in `@settings` > **Storage Config**
+- Upon confirmation, the purchased stack will be **automatically sent to your Bulk Buy storage**: Storage A, unless you choose another tab in `@settings` > **Storage Config**. You can also send it to a guild storage tab you have deposit access to
 - A maximum of **10 stacks (30,000 each)** of the same item can exist in storage at any given time
 
 ![Fast Regen](img/bulk_img.webp)

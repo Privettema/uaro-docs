@@ -1,5 +1,5 @@
 ---
-updated: 2026-12-22
+updated: 2026-12-29
 ---
 
 # Commands
@@ -153,7 +153,7 @@ The options in this menu are currently:
 8. **Show Teleport Pevious Position** - Shows your last teleport on the minimap
 9. **Direct Message Warning** -
 10. **Time Mode** - Toggle the night/day cycle between permanent night or day, or keep the default cycle
-11. **Item from Storage Weight Limit** - Determine how much weight you can carry from storage when moving items or using `@itemtake`
+11. **Item from Storage Weight Limit** - Determine how much weight you can carry from storage when moving items or using `@itemtake`. It applies to personal and guild storage
 12. **Anouncement Config** - Options for visibility of overhead announcements
 13. **Channel Config** - Options for visibility of active server chat channels
 14. **Storage Config** - Rename your 3 storage tabs (up to 23 characters each) or restore their default names, choose the **Bulk Buy Storage**, turn **Open Previous Storage** on or off, and set a storage for **Usables**, **Equips** and **Misc** items, used by [`@cs`](#storage-commands)
@@ -246,11 +246,16 @@ Personal storage has 3 tabs: Storage A, B and C. Storage NPCs open Storage A, or
 
 - `@switchstorage` or `@ss`
 
-    Switches to another of your storage tabs while your storage is open. The menu shows how many item slots each tab uses.
+    Switches to another of your storage tabs while your storage is open. The menu shows how many item slots each tab uses. With guild storage open, it switches between the guild storage tabs you have access to.
 
 - `@compactstorage` or `@cs`
 
     Stacks your items across all 3 tabs. Every copy of an item goes to the first storage that already holds it (Storage A before B before C), and if that storage is full, the rest goes to the next one. Items of a category you set in **Storage Config** (Usables, Equips or Misc) go to that storage instead. Each tab is also sorted, and you get a recap of how many items moved and stacks merged. Your storage must be open, and you can use it once every 5 seconds.
+
+    With guild storage open, it stacks the guild's items instead. You need both deposit and withdrawal access, and only tabs where you have both are included.
+
+    !!! warning "Restricted Guild Tabs"
+        Copies of an item go to the first guild tab that already holds it, so items from a restricted tab can end up in the other one.
 
 ## @quickstash - Fast Storage
 
@@ -421,12 +426,12 @@ Get quick, accurate information about mobs and items in-game without having to s
 
     All guild functions in a single command:
 
-    - **Storage Logs** — see who accessed guild storage and when. 150 lines per query, time ranges (last 24h / 7d / 30d / all time), Withdraw / Deposit / Both filters
+    - **Storage Logs** — see who accessed guild storage and when. 150 lines per query, time ranges (last 24h / 7d / 30d / all time), Withdraw / Deposit / Both filters. Each entry shows the storage tab used
     - **Bank Logs** — guild bank activity, moved out of the **Guild Agent** NPC
     - **Request Tokens** — request WoE tokens
-    - **Management** (guild leader only) — every permission setting per guild position
+    - **Management** (guild leader only) — every permission setting per guild position. **Guild Storages** renames the storage tabs and sets **Deposit** and **Withdraw** access for each one, and **Guild Bank Access** does the same for the bank
 
-    Members with bank access see the current guild bank balance when the menu opens. The guild leader always has bank access.
+    Members with deposit or withdrawal access to the bank see its current balance when the menu opens, and can read the bank logs. The guild leader always has full access.
 
     `@guildbank` and `@guildlog` have been removed — everything now lives in `@guild`.
 
